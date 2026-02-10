@@ -1,0 +1,1 @@
+# trabalho-faculdade-or-amento-de-aluguel-.man.py
